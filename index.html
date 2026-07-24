@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#home">My<span>Portfolio</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <p class="eyebrow">HELLO, I AM</p>
+        <h1>Your Name</h1>
+        <h2>A passionate student and future developer.</h2>
+        <p class="intro">Welcome to my personal portfolio website. Here you can learn about me, my skills, and the projects I am working on.</p>
+        <a class="button" href="#projects">View My Work</a>
+      </div>
+      <div class="avatar" aria-label="Profile placeholder">YN</div>
+    </section>
+
+    <section id="about" class="section">
+      <p class="eyebrow">ABOUT ME</p>
+      <h2>Learning, creating, and growing.</h2>
+      <p>I am a student interested in technology and web design. I enjoy learning new skills, solving problems, and building simple projects that are useful and easy to use. My goal is to become a confident software professional.</p>
+    </section>
+
+    <section id="skills" class="section light-section">
+      <p class="eyebrow">MY SKILLS</p>
+      <h2>What I am learning</h2>
+      <div class="skills-grid">
+        <article class="card"><span>💻</span><h3>Web Design</h3><p>Creating clean, simple, and responsive web pages.</p></article>
+        <article class="card"><span>🎨</span><h3>Creativity</h3><p>Turning ideas into attractive and useful designs.</p></article>
+        <article class="card"><span>🤝</span><h3>Teamwork</h3><p>Working with others and sharing ideas clearly.</p></article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <p class="eyebrow">MY PROJECTS</p>
+      <h2>A few things I have made</h2>
+      <div class="projects-grid">
+        <article class="project-card"><div class="project-icon">☀️</div><h3>Weather Information Page</h3><p>A clean page design that presents weather details for a city.</p><span>HTML · CSS</span></article>
+        <article class="project-card"><div class="project-icon">✓</div><h3>Daily Task Planner</h3><p>A simple design for organizing important daily tasks.</p><span>HTML · CSS</span></article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <p class="eyebrow">CONTACT ME</p>
+      <h2>Let’s connect</h2>
+      <p>Have a question or want to work together? Send me a message.</p>
+      <form id="contact-form">
+        <input type="text" placeholder="Your name" required />
+        <input type="email" placeholder="Your email" required />
+        <textarea placeholder="Your message" required></textarea>
+        <button class="button" type="submit">Send Message</button>
+        <p id="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>© 2026 Your Name · Built as a mini project</footer>
+  <script src="script.js"></script>
+</body>
+</html>
